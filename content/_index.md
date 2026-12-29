@@ -8,6 +8,14 @@ description: "PhD Student at HKU"
 <ul class="cv-news-list">
 <li>
 <time datetime="2026">2026</time>
+<p>Our papers <a href="https://openreview.net/forum?id=LhzycTQBqu">OmniGym</a> and <a href="https://openreview.net/forum?id=UQiulanGmL">CloudGym</a> have been recommended for acceptance at <strong>ICLR 2027</strong>.</p>
+</li>
+<li>
+<time datetime="2026">2026</time>
+<p>Our paper <strong>AsymANN</strong> on fast updates and search in graph-based vector indexes has been accepted to <strong>FAST 2027</strong>.</p>
+</li>
+<li>
+<time datetime="2026">2026</time>
 <p><a href="https://arxiv.org/abs/2609.12399">OneLA: Scaling Linear-Attention Decoding to Large Beams in Generative Recommendation</a> received the <strong>Best Paper Award</strong> at <a href="https://atcworkshop-rec.github.io/"><strong>ACM SIGOPS ATC 2026 Workshop</strong> (FRecSys ’26)</a>.</p>
 </li>
 <li>
@@ -42,8 +50,11 @@ description: "PhD Student at HKU"
 <li><a href="https://arxiv.org/abs/2211.11543">Leveraging Orbital Information and Atomic Feature in Deep Learning Model</a> <span class="cv-paper-venue">arXiv</span> <span class="cv-paper-authors"><strong>Xiangrui Yang</strong></span></li>
 </ol>
 <details class="cv-paper-more">
-<summary><span class="cv-paper-group">More Publications</span><span class="cv-paper-count">9</span></summary>
+<summary><span class="cv-paper-group">More Publications</span><span class="cv-paper-count">12</span></summary>
 <ol class="cv-paper-list">
+<li><a href="https://openreview.net/forum?id=LhzycTQBqu">OmniGym: A Closed-Loop Evaluation Framework for Full-Duplex Omni Models</a> <span class="cv-paper-venue">ICLR 2027</span> <span class="cv-paper-authors">Minghao Li, Zhaoyi Li, Ziqian Liu, Daqian Ding, <strong>Xiangrui Yang</strong>, Ruiyang Ma, Teng Ma, Yibo Huang, Yunming Xiao, Yiming Qiu</span></li>
+<li><a href="https://openreview.net/forum?id=UQiulanGmL">CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?</a> <span class="cv-paper-venue">ICLR 2027</span> <span class="cv-paper-authors">Minghao Li, Ziqian Liu, Daqian Ding, Ziyu Mao, <strong>Xiangrui Yang</strong>, Si Qin, Tianyin Xu, Yiming Qiu</span></li>
+<li><span>AsymANN: Enabling Fast Update and Search for Graph-based Vector Index with Asymmetric Topology Consistency</span> <span class="cv-paper-venue">FAST 2027</span> <span class="cv-paper-authors">Bing Tian, Jianhao Mu, Haikun Liu, Lin Gu, <strong>Xiangrui Yang</strong>, Yuhang Tang, Zhuohui Duan, Xiaofei Liao, Hai Jin</span></li>
 <li><span>FlagCD: Exact Request-Constrained Decoding over Billion-Scale Item Catalogs</span> <span class="cv-paper-venue">ATC 2026 (FRecSys ’26)</span> <span class="cv-paper-authors">Jiawei Yang, <strong>Xiangrui Yang</strong>, Cheng Peng, Zihao Zheng, Liang Zeng, Yunfeng Zhao, Lei Yan, Yuting Deng, Jiaqiang Liu, Xiao Liang</span></li>
 <li><a href="https://www.usenix.org/conference/fast26/presentation/zhan">Rearchitecting Buffered I/O in the Era of High-Bandwidth SSDs</a> <span class="cv-paper-venue">FAST 2026</span> <span class="cv-paper-authors">Yekang Zhan, Tianze Wang, Zheng Peng, Haichuan Hu, Jiahao Wu, <strong>Xiangrui Yang</strong>, Qiang Cao, Hong Jiang, Jie Yao</span></li>
 <li><a href="https://ieeexplore.ieee.org/abstract/document/11311058">ASMA: An Anisotropy Scaling Memristor-based Accelerator for LLM Inference</a> <span class="cv-paper-venue">ICCD 2025</span> <span class="cv-paper-authors">Zijian Xiong, <strong>Xiangrui Yang</strong>, Yuhang Zhang, Yue Zhou, Jianguo Yang, Yaoyu Tao, Xiangshui Miao, Yuhui He</span></li>
